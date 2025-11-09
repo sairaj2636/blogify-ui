@@ -1,0 +1,355 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html,body{
+  width: 100%;
+  height: 100%;
+}
+
+#home{
+  width: 100%;
+  height: 100vh;
+  background-color: rgb(195, 234, 247);
+}
+
+#MainComp{
+  width: 100%;
+  height: 87.7vh;
+  display: flex;
+  /* background-color: red; */
+}
+
+#ContentComp{
+  width: 86%;
+   overflow-y: auto;
+   overflow-x: hidden;
+  height: 100%;
+  /* background-image: url('images/backgroundImageBlog2.jpg');
+   background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center; */
+  /* background-color: aqua; */
+}
+
+
+#AddBlog{
+  width: 100%;
+  height: 100vh;
+  /* background-color: red; */
+}
+
+#Mainbox{
+  width: 100%;
+  height: 87.8vh;
+  /* background-color: aqua; */
+  display: flex;
+}
+
+#AddBox{
+  width: 86%;
+  height: 100%;
+  display: flex;
+}
+
+#input-box{
+  width: 60%;
+  margin: 20px 0 0 20px;
+  height: 95%;
+  background-color:black;
+  border-radius: 20px;
+  border: 4px solid red;
+}
+
+#input-box p{
+  font-weight: 600;
+  margin: 20px 0 15px 35px;
+  font-size: 20px;
+  color: white;
+}
+
+#file{
+  font-size: 21px;
+  width: 90%;
+  margin: 3px 0 20px 35px;
+  color: white;
+  font-weight: 600;
+   background-color: black;
+   border: 2px solid white;
+   color: white;
+    border-radius: 25px;
+}
+
+#title{
+  padding: 8px 20px 8px 20px;
+  width: 90%;
+  margin: 3px 0 20px 35px;
+   background-color: black;
+   font-size:20px;
+   border: 2px solid white;
+   color: white;
+   border-radius: 22px;
+}
+#title::placeholder{
+  font-size: 20px;
+}
+
+#textarea{
+  width: 90%;
+  margin: 3px 0 0 35px;
+  font-size:20px;
+   padding: 5px 20px 100px 20px;
+   background-color: black;
+   border: 2px solid white;
+   color: white;
+   border-radius: 20px;
+}
+#textarea::placeholder{
+  font-size: 20px;
+}
+
+.ErrMessage{
+  color: red;
+  font-weight: 600;
+  margin-left: 40px;
+  margin-top: 2px;
+   display: inline-block;
+    animation: shake-left-right 1s ease-in-out 1;
+}
+
+@keyframes shake-left-right {
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(-5px); }
+  50%  { transform: translateX(5px); }
+  75%  { transform: translateX(-3px); }
+  100% { transform: translateX(0); }
+}
+/* .loader{
+  margin-right: 20px;
+  width: 20px;
+  height: 20px;
+} */
+#btn{
+  padding: 10px 30px 10px 30px;
+  margin:20px 0 0 35px;
+  border-radius: 30px;
+  font-weight: 600;
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+}
+
+#btn:hover{
+  background-color: red;
+}
+
+#YourBlogs{
+  width: 35%;
+  height: 95%;
+  margin: 20px 0 0 20px;
+  background-color: black;
+  border-radius: 20px;
+  border: 3px solid red;
+  overflow-y: auto;
+}
+
+#YourBlogs h2{
+ font-size: 20px;
+ text-align: center;
+ color: white;
+ margin-top:50px;
+}
+
+#Your-Whole{
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background-color: lightseagreen;
+}
+
+#Your-added-main{
+  width: 100%;
+  /* background-color: lightblue; */
+  overflow: hidden;
+}
+
+#Your-main2{
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  /* background-color: lightseagreen; */
+}
+
+#last{
+  width: 100%;
+  height: 12%;
+}
+#Your-main2 h1{
+  text-align: center;
+  font-size: 50px;
+  margin-top: 100px;
+}
+
+#footer{
+  width: 100%;
+  height: 50%;
+  background-color: brown;
+}
+
+#footer-gap{
+  width: 100%;
+  height: 5%;
+  background-color: bisque;
+}
+
+#comment-box{
+  width: 100%;
+  height: 40%;
+  /* background-color:lightsteelblue; */
+  /* border: 1px solid black; */
+}
+
+#comments{
+  width: 100%;
+  min-height: 10%;
+  /* background-color:chocolate; */
+  /* overflow-y: auto; */
+}
+
+#comments h1{
+  margin: 20px 0 20px 100px;
+}
+
+#comment-box img{
+ width: 50px;
+ border-radius: 50px;
+ border: 1.5px solid black;
+ margin: 0 0 0 100px;
+}
+
+#comment-box span{
+ font-size: 25px;
+ font-weight: 700;
+ margin-left: 15px;
+}
+
+#comment-box #part1{
+ width: 100%;
+ height: 30%;
+ /* background-color: red; */
+ display: flex;
+ align-items: center;
+}
+
+#comment-box #part2{
+ width: 100%;
+ height: 70%;
+}
+
+#comment-box #part2 textarea{
+ width: 85%;
+ height: 50%;
+ margin: 5px 0 0 100px;
+ font-size:15px;
+ padding: 5px 7px 0 7px;
+ font-weight: 500;
+ border-radius: 10px;
+}
+
+#comments #no-comment{
+  padding-left: 50px;
+  font-size: 25px;
+}
+
+#comment-box #part2 textarea::placeholder{
+ font-size: 18px;
+ font-weight: 500;
+ padding: 0 0 0 2px;
+}
+
+#comment-box #part2 .add{
+ margin: 8px 0 0 100px;
+}
+
+#comment-box #part2 #empty{
+ margin: 0 0 0 100px;
+ font-size: 15px;
+ color: red;
+ display: inline-block;
+    animation: shake-left-right 1s ease-in-out 1;
+}
+
+#comment-box #part2 #save{
+ margin: 0 0 0 100px;
+ font-size: 15px;
+ color: rgb(8, 164, 8);
+ display: inline-block;
+    animation: shake-up-down 1s ease-in-out 1;
+}
+@keyframes shake-up-down {
+  0%   { transform: translateY(0); }
+  25%  { transform: translateY(-5px); }
+  50%  { transform: translateY(2px); }
+  75%  { transform: translateY(0); }
+  100% { transform: translateY(0); }
+}
+#blog-main{
+  width: 100%;
+  height: 100vh;
+  /* background-color: lightblue; */
+}
+
+#nav-fixed{
+  position: fixed;
+  width: 100%;
+  height: 30%;
+}
+
+#read-page{
+ width: 100%;
+ height: 100%;
+ overflow-y: auto;
+}
+
+#read-page h2{
+ margin: 20px 50px 0 50px;
+}
+
+#read-page h6{
+ margin: 40px 50px 50px 50px;
+}
+
+#read-page #img{
+ height: 100%;
+ width: 100%;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+#img img{
+   height: 500px;
+   border-radius: 10px;
+   margin-top: 100px;
+}
+
+#nav-new-one{
+width: 100%;
+/* position: fixed; */
+}
+
+#main-new-one{
+width: 100%;
+height: 87.5vh;
+overflow-y: auto;
+/* background-color: lightseagreen; */
+}
+
+#main-whole{
+width: 100%;
+height: 100vh;
+background-color: rgb(195, 234, 247);
+}

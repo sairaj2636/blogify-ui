@@ -1,0 +1,100 @@
+#footer{
+  width: 100%;
+  height: 50%;
+  background-color: black;
+}
+
+#footerGap{
+  width: 100%;
+  height: 1%;
+  /* background-color: bisque; */
+}
+
+#box1{
+  width: 100%;
+  height: 18%;
+  background-color: lightblue;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+#box1 span{
+  /* color: white; */
+  font-weight: 500;
+}
+
+#box1 a{
+  color: black;
+  margin: 0 30px 0 20px;
+}
+
+
+#box2{
+  width: 100%;
+  height: 67%;
+  background-color: rgb(1, 1, 26);
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+}
+
+
+#part1{
+width: 46%;
+height: 100%;
+padding: 30px 20px 0 30px;
+/* background-color: red; */
+color: white;
+}
+#part1 h4{
+ padding-bottom: 7px;
+border-bottom: 2px solid white;
+}
+
+
+#part2{
+width: 27%;
+height: 100%;
+color: white;
+padding: 30px 100px 0 140px;
+/* background-color:blue; */
+}
+
+#part2 h4{
+  padding-bottom: 7px;
+border-bottom: 2px solid white;
+}
+
+#part3{
+width: 27%;
+height: 100%;
+color: white;
+padding: 30px 100px 0 50px;
+/* background-color: blueviolet; */
+}
+
+#part3 h4{
+ padding-bottom: 7px;
+border-bottom: 2px solid white;
+}
+
+#box3{
+  height: 15%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: lightblue; */
+}
+
+#span1{
+font-weight: 700;
+color: gray;
+}
+
+#span2{
+font-weight: 400;
+color: white;
+margin-left: 5px;
+}
